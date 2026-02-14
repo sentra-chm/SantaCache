@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=45", "pybind11>=2.6.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "santacache"
+version = "0.1.0"
+description = "A high-performance, thread-safe TTL cache with Python bindings"
+readme = "README.md"
+license = "MPL-2.0"
+authors = [
+    {name = "SantaCache Developer", email = "codwiz@yandex.ru"}
+]
+keywords = ["cache", "ttl", "thread-safe", "performance", "bot", "caching"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: C++",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Database :: Front-Ends",
+    "Topic :: System :: Caching",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "pybind11>=2.6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=6.0",
+    "pytest-cov>=2.0",
+    "black>=21.0",
+    "flake8>=3.8",
+    "mypy>=0.800",
+]
+docs = [
+    "sphinx>=4.0",
+    "sphinx-rtd-theme>=1.0",
+    "myst-parser>=0.15",
+]
+
+[project.urls]
+Homepage = "https://github.com/sentra-chm/SantaCache"
+Repository = "https://github.com/sentra-chm/SantaCache.git"
+"Bug Tracker" = "https://github.com/sentra-chm/SantaCache/issues"
+Changelog = "https://github.com/sentra-chm/SantaCache/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+packages = ["santacache"]
+
+[tool.setuptools.package-data]
+santacache = ["*.pyi", "py.typed"]
+
